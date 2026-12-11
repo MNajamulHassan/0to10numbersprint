@@ -1,4 +1,8 @@
-# Number Pattern Generator
+# 🔢 Number Pattern Generator (C++)
+
+<p>
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-beginner%20project-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=101826">
+</p>
 
 ## Description
 
@@ -40,14 +44,14 @@ Enter a number (0-10): 2
 To compile and run the program, use a C++ compiler such as g++:
 
 ```
-g++ number_pattern.cpp -o number_pattern
+g++ 0_to_10.cpp -o number_pattern
 ./number_pattern
 ```
 
 For Windows (Dev-C++ or MinGW):
 
 ```
-g++ number_pattern.cpp -o number_pattern.exe
+g++ 0_to_10.cpp -o number_pattern.exe
 number_pattern.exe
 ```
 
